@@ -82,6 +82,14 @@ Odseky 11 a 12 upravujú vzdialený prístup: zahraničná burza alebo organizá
 
 Príklad: Akciová spoločnosť so sídlom v Bratislave, ktorá by bez povolenia prevádzkovala elektronickú platformu na párovanie pokynov na nákup a predaj akcií a označovala sa ako „Burza cenných papierov“, by porušila odseky 6 a 7, ako aj § 3a.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [18SKomp/10/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 10. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-18SKomp-10-2025.md)
+  > „Žalobkyňa ako emitent nechala prijať svoje cenné papiera na obchodovanie na tomto regulovanom voľnom trhu na základe jej žiadosti, pričom vzťah medzi burzou ako prevádzkovateľom obchodného systému (organizátorom tohto trhu) a emitentom je vzťahom súkromnoprávnym, vzniknutým na základe autonómnej vôle sporových strán, v rámci ich podnikateľskej činnosti. Pokiaľ z ustanovenia § 2 ods. 10 zákona č. 429/2002 Z. z. vyplýva priamy odkaz na Obchodný zákonník, je potrebné na uvedený právny vzťah aplikovať ustanovenia Obchodného zákonníka (m. m. R 55/2017).“
+- *NS SR* [8Nds/5/2016](https://www.nsud.sk/data/att/faa/653616.157423.pdf) — 30. 11. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Nds-5-2016.md)
+  > „Z vyššie citovaných ustanovení zákona č. 429/2002 Z.z. je nesporné, že žalovaná burza cenných papierov je právnickou osobou, ktorej zákon zveruje aj rozhodovanie v prípadoch ustanovených týmto zákonom, a teda žalovaná má v určitých prípadoch postavenie správneho orgánu. Pokiaľ zákon zveril rozhodovanie o právach a povinnostiach fyzických a právnických osôb ďalšej právnickej osobe, je jej rozhodnutie potrebné považovať za rozhodnutie správneho orgánu.“
+  *Poznámka:* Novšie uznesenie kompetenčného senátu NSS SR sp. zn. 18SKomp/10/2025 zdôrazňuje, že rozhodovanie burzy možno považovať za výkon verejnej správy len vtedy, ak to zákon výslovne ustanovuje; vzťah burzy a emitenta pri prijatí na trh je súkromnoprávny.
+
 ### § 3 — Vymedzenie pojmov
 
 **Znenie predpisu:**
@@ -597,6 +605,14 @@ Rozhodovanie o prijatí cenných papierov podľa § 25 ods. 4 a o podmienečnom 
 Odsek 3 upravuje kvórum a väčšiny: uznášaniaschopnosť pri prítomnosti aspoň polovice členov, rozhodovanie väčšinou prítomných, rozhodujúci hlas predsedu pri rovnosti hlasov. Pri burzových pravidlách sa vyžaduje kvalifikované kvórum dvoch tretín členov a dvojtretinová väčšina prítomných; inak je rozhodnutie neplatné. Zákon tak výslovne spája porušenie procesných pravidiel s neplatnosťou, čo je pri vnútorných rozhodnutiach korporácie skôr výnimočné. Odseky 4 a 5 upravujú postavenie predsedu a podpredsedu, ktorých určuje valné zhromaždenie (§ 8 ods. 3 písm. d).
 
 Príklad: Predstavenstvo s piatimi členmi schváli zmenu burzových pravidiel na zasadnutí, na ktorom sú prítomní traja členovia. Hoci hlasovali všetci za, nebolo dosiahnuté kvórum dvoch tretín členov (aspoň štyria) a rozhodnutie je neplatné; návrh nemožno predložiť Národnej banke Slovenska na schválenie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [18SKomp/10/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 10. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-18SKomp-10-2025.md)
+  > „Na základe § 10 ods. 1 písm. e) zákona č. 429/2002 Z. z. o tom rozhoduje predstavenstvo burzy, ktoré je jej štatutárnym orgánom (§ 9 ods. 1 tohto zákona), ale niektorými rozhodnutiami môže poveriť generálneho riaditeľa burzy, teda výkonný orgán a zamestnanca burzy (§ 12 ods. 1 a 2 citovaného zákona). Z uvedených ustanovení vyplýva, že prijatie cenného papiera na burzu sa uskutočňuje spravidla na základe obojstranných prejavov vôle - žiadosti emitenta a rozhodnutia štatutárneho orgánu, resp. vedúceho zamestnanca burzy.“
+  >
+  > „Sama skutočnosť, že podmienky tohto právneho vzťahu sú podrobne regulované zákonom č. 429/2002 Z. z., ešte neznamená, že pri tom burza vykonáva verejnú správu na účely § 4 SSP.“
+  *Poznámka:* Súd odkazuje na písm. e); v aktuálnom znení upravuje rozhodovanie predstavenstva o prijatí cenných papierov na trh burzy písm. d).
 
 ### § 11 — Dozorná rada
 

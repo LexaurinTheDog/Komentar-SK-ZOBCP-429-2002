@@ -33,7 +33,7 @@ Zákon sa člení na šesť častí a prílohu. Komentár je členený do piatic
 
 ## Metóda
 
-Doslovné znenie zákona bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (s kontrolným súčtom SHA-256 zdrojového súboru) bez ručných úprav; odkazy v hranatých zátvorkách sú poznámky pod čiarou zo zdroja. Výklad vychádza výlučne zo samotného textu zákona, jeho poznámok pod čiarou a systematických súvislostí, bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie komentára.** Iné právne predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zákon. Príklady uvedené vo výklade sú fiktívne a slúžia len na ilustráciu.
+Doslovné znenie zákona bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (s kontrolným súčtom SHA-256 zdrojového súboru) bez ručných úprav; odkazy v hranatých zátvorkách sú poznámky pod čiarou zo zdroja. Výklad vychádza výlučne zo samotného textu zákona, jeho poznámok pod čiarou a systematických súvislostí, bez využitia komerčných právnych databáz. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Iné právne predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zákon. Príklady uvedené vo výklade sú fiktívne a slúžia len na ilustráciu.
 
 ## Licencia
 

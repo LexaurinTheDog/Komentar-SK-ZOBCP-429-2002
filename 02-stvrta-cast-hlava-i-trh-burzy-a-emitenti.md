@@ -586,6 +586,13 @@ Odseky 9 až 12 zabezpečujú koordináciu v rámci Európskej únie. Národná 
 
 Príklad: Emitent nezverejní ročnú finančnú správu (§ 34). Burza ho vyzve na nápravu a pozastaví obchodovanie s akciami. Ak emitent ani v určenej lehote správu nezverejní, burza akcie vylúči; emitent potom musí vyhlásiť povinnú ponuku na prevzatie a zodpovedá investorom za škodu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [18SKomp/10/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 10. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-18SKomp-10-2025.md)
+  > „Pojem ,,rozhodovanie“ predpokladá autoritatívnosť a vrchnostenskosť. Ustanovenia § 38 ods. 3 zákona č. 429/2002 Z. z. však samy osebe opatreniam burzy nepriznávajú akékoľvek vlastnosti typické pre verejno-mocenské prejavy vôle (materiálna či formálna právoplatnosť, formálna záväznosť pre iné orgány verejnej moci). Samotný akt vylúčenia z obchodovania možno charakterizovať ako jednostranné právne konanie, ktoré smeruje k zániku právneho vzťahu spočívajúceho v prístupe k trhu burzy, založeného súhlasnými prejavmi vôle emitenta a burzy, prípadne k jeho výraznej modifikácii. Opatrenie sa nevydáva formou rozhodnutia a nie je proti nemu prípustný opravný prostriedok.“
+  >
+  > „Toto rozhodovanie by teda mohlo byť považované za rozhodovanie pri výkone verejnej správy, len ak by to zákon výslovne ustanovil.“
+
 ### § 38a — Dočasné zastavenie obchodovania s finančnými nástrojmi
 
 **Znenie predpisu:**
