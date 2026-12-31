@@ -90,6 +90,8 @@ Príklad: Akciová spoločnosť so sídlom v Bratislave, ktorá by bez povolenia
   > „Z vyššie citovaných ustanovení zákona č. 429/2002 Z.z. je nesporné, že žalovaná burza cenných papierov je právnickou osobou, ktorej zákon zveruje aj rozhodovanie v prípadoch ustanovených týmto zákonom, a teda žalovaná má v určitých prípadoch postavenie správneho orgánu. Pokiaľ zákon zveril rozhodovanie o právach a povinnostiach fyzických a právnických osôb ďalšej právnickej osobe, je jej rozhodnutie potrebné považovať za rozhodnutie správneho orgánu.“
   *Poznámka:* Novšie uznesenie kompetenčného senátu NSS SR sp. zn. 18SKomp/10/2025 zdôrazňuje, že rozhodovanie burzy možno považovať za výkon verejnej správy len vtedy, ak to zákon výslovne ustanovuje; vzťah burzy a emitenta pri prijatí na trh je súkromnoprávny.
 
+**Vzťah burzy a emitenta na regulovanom voľnom trhu.** V uznesení 18SKomp/10/2025 (bod 21) kompetenčný senát NS SR a NSS SR vychádzal zo žiadosti emitenta o prijatie cenných papierov na obchodovanie a zo zmluvného vzťahu podnikateľov. Výslovný odkaz v ods. 10 viedol k použitiu Obchodného zákonníka. Opatrenie o pozastavení obchodovania za týchto okolností nemalo povahu rozhodnutia orgánu verejnej správy. Senát vylúčil právomoc správneho súdu bez toho, aby rozhodol o dôvodnosti samotného nároku. (ECLI:SK:NSSSR:2025:9625200212.1)
+
 ### § 3 — Vymedzenie pojmov
 
 **Znenie predpisu:**
